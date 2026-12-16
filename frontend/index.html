@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lead App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>📋 Lead App</h1>
+    <p id="status">Backend check ho raha hai...</p>
+
+    <form id="lead-form" class="card">
+        <label for="name">Naam</label>
+        <input type="text" id="name" placeholder="Client ka naam">
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" placeholder="98XXXXXXXX">
+
+        <label for="service">Service</label>
+        <select id="service">
+            <option>Meta Ads</option>
+            <option>Google Ads</option>
+            <option>Website</option>
+            <option>WhatsApp API</option>
+        </select>
+
+        <button type="submit">Lead Save Karo</button>
+    </form>
+
+    <div class="card">
+        <h2>Saari Leads (<span id="count">0</span>)</h2>
+        <ul id="lead-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
