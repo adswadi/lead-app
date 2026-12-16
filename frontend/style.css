@@ -82,3 +82,10 @@ h2 {
 #lead-list li:last-child {
     border-bottom: none;
 }
+
+.delete-btn {
+    width: auto;
+    padding: 6px 10px;
+    font-size: 14px;
+    background: #ef4444;
+}
