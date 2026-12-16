@@ -31,9 +31,25 @@ async function loadLeads() {
     leads.forEach(function (lead) {
         const li = document.createElement("li");
         li.textContent = lead.name + " • " + lead.phone + " • " + lead.service;
+
+        const btn = document.createElement("button");
+        btn.textContent = "🗑️";
+        btn.className = "delete-btn";
+        btn.addEventListener("click", function () {
+            deleteLead(lead.id);
+        });
+        li.appendChild(btn);
+
         list.appendChild(li);
     });
 }
+
+// 4) Ek lead delete karo, phir list dobara laao
+async function deleteLead(id) {
+    await fetch(API + "/api/leads/" + id, { method: "____" });   // 🧩 3
+    ____();                                                        // 🧩 4
+}
+
 
 // 3) Form bharne par nayi lead backend ko bhejo
 form.addEventListener("submit", async function (event) {
