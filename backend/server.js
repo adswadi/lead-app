@@ -53,7 +53,18 @@ app.post("/api/leads", function (req, res) {
     saveLeads(leads);
     res.status(201).json(newLead);
 });
+// 4) Ek lead delete karo
+app.delete("/api/leads/:id", function (req, res) {
+    const id = Number(req.params.id);   // URL se id nikalo
+    const leads = readLeads();
 
+    const bachiHui = leads.filter(function (lead) {
+        return lead.id !== id;        // 🧩 1: kis cheez se compare karna hai?
+    });
+
+    saveLeads(bachiHui);                     // 🧩 2: file mein SAVE karne wala function?
+    res.json({ message: "Lead delete ho gayi" });
+});
 app.listen(PORT, function () {
     console.log("✅ Backend chalu hai: http://localhost:" + PORT);
 });
