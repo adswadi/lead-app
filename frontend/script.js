@@ -46,8 +46,8 @@ async function loadLeads() {
 
 // 4) Ek lead delete karo, phir list dobara laao
 async function deleteLead(id) {
-    await fetch(API + "/api/leads/" + id, { method: "____" });   // 🧩 3
-    ____();                                                        // 🧩 4
+    await fetch(API + "/api/leads/" + id, { method: "DELETE" });   // 🧩 3
+    loadLeads();                                                        // 🧩 4
 }
 
 
